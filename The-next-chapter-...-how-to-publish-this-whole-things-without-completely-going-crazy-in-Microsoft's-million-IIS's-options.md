@@ -1,0 +1,5 @@
+This book is amazing as it gets right to making an app correctly and cuts through all the mess that MVC (Microsoft) introduces for simple apps. A great boiler plate for all my future projects. 
+
+A missing chapter (lol) is publishing this whole thing to a non-root (eg not to http://somesite.com/ but to http://somesite.com/aSubDirectory). I have added in point form the info that needs to be to change the root of the site AND publish both projects in the solution. I hope it helps others. Please comment on the article and we together can make it better. If many people are interested I could add more screenshots etc. but I am waiting to see how many people bite on this before I invest too much time. I hope Alex steals the info (please do) and adds it to his next book but if he does not have time, at least we have something - that is the intent.
+
+[http://elbsolutions.com/projects/missing-publish-angular-net-mvc-app-book-read/](http://elbsolutions.com/projects/missing-publish-angular-net-mvc-app-book-read/)
